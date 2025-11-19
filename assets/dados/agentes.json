@@ -1,0 +1,58 @@
+[
+  {
+    "id": "nick.fury",
+    "senha": "fury123",
+    "nome": "Nick Fury",
+    "foto": "assets/nickfury.jpg",
+    "mensagem": "Bem-vindo, Diretor Fury."
+  },
+  {
+    "id": "maria.hill",
+    "senha": "hill321",
+    "nome": "Maria Hill",
+    "foto": "assets/hill.jpg",
+    "mensagem": "Boas-vindas, Agente Hill."
+  },
+  {
+    "id": "clint.barton",
+    "senha": "hawkeye",
+    "nome": "Gavião Arqueiro",
+    "foto": "assets/hawkeye.jpg",
+    "mensagem": "Boas-vindas, Agente Barton."
+  },
+  {
+    "id": "natasha.romanoff",
+    "senha": "widow",
+    "nome": "Viúva Negra",
+    "foto": "assets/viuva.jpg",
+    "mensagem": "Boas-vindas, Agente Romanoff."
+  },
+  {
+    "id": "phil.coulson",
+    "senha": "coulson",
+    "nome": "Phil Coulson",
+    "foto": "assets/coulson.jpg",
+    "mensagem": "Boas-vindas, Agente Coulson."
+  },
+  {
+    "id": "bucky.barnes",
+    "senha": "winter",
+    "nome": "Bucky Barnes",
+    "foto": "assets/bucky.jpg",
+    "mensagem": "Boas-vindas, Agente Barnes."
+  },
+  {
+    "id": "peter.parker",
+    "senha": "spidey",
+    "nome": "Homem-Aranha",
+    "foto": "assets/spidey.jpg",
+    "mensagem": "Boas-vindas, Agente Parker."
+  },
+  {
+    "id": "steve.rogers",
+    "senha": "america",
+    "nome": "Capitão América",
+    "foto": "assets/capitao.jpg",
+    "mensagem": "Boas-vindas, Capitão."
+  }
+]
